@@ -10,7 +10,7 @@ A 3rd-year CSE student venturing into Cybersecurity with a growing technisoul.
 <!--now-->
 
 [**unbox**](https://github.com/itzz-inbathamizhanS/unbox), zero-overhead streaming download extractor and in-place archive unpacker.  
-<sub>Last commit 8 Dec 2026 · Support encrypted remote ZIP streaming with Zip4j AES and ZipCrypto</sub>
+<sub>Last commit 8 Dec 2026 · Harden durability, manifest verification, redirect/stall security, and preflight</sub>
 
 <!--/now-->
 
